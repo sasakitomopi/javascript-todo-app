@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylesheet.css">
+    <title>JavaScript TODO</title>
+</head>
+<body>
+    <!--TODOエリア-->
+    <div class="todo-area">
+        <p>TODO：</p>
+        <input type="text" id="todo">
+    </div>
+    <!-- 優先度 & 期日エリア-->
+    <div class="priority-due-date-area">
+        <div class="priority-area">
+            <!-- 優先度 -->
+            <p>優先度：</p>
+            <select>
+                <option value="高">高</option>
+                <option value="中">中</option>
+                <option value="低">低</option>
+            </select>
+        </div>
+        <div class="due-date-area">
+            <!-- 期日 -->
+            <p>期日：</p>
+            <input type="date" id="date">    
+        </div>
+    </div>
+    <!-- 登録ボタン -->
+    <button id="register">登録</button>
+
+    <!-- テーブル -->
+     <table id="table">
+        <tr id="table-header">
+            <td class="table-cell">TODO</td>
+            <td class="table-cell">優先度</td>
+            <td class="table-cell">期日</td>
+            <td class="table-cell">完了</td>
+        </tr>
+        <tr id="table-row">
+            <td class="table-cell">桃から生まれる</td>
+            <td class="table-cell">高</td>
+            <td class="table-cell">2026-02-21</td>
+            <td class="table-cell">
+                <input type="checkbox" name="complete" />
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

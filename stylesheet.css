@@ -1,0 +1,54 @@
+input {
+    height: 30%;
+}
+
+.todo-area {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    max-height: 30px;
+}
+
+.priority-due-date-area {
+    display:flex;
+    gap:0px 16px;
+}
+
+.priority-area {
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+.due-date-area {
+    display:flex;
+    align-items:center;
+    gap:8px;
+}
+
+#register {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    opacity: 0.7;
+}
+
+#table {
+    margin-top: 16px;
+    text-align: center;
+    border-collapse: collapse;      
+    border: 1px solid gray;
+    width: max-content;
+}
+
+#table-header {
+    font-weight: bold;
+    background-color: #E8DABE;
+    border: 1px solid gray;
+}
+
+.table-cell {
+    border: 1px solid gray;
+    padding: 4px 12px;
+}
